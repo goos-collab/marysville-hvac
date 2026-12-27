@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marysville Heating, Cooling &amp; Plumbing | Same-Day Local Service</title>
+  <meta name="description" content="Fast, local furnace repair, HVAC service, and emergency plumbing in Marysville and Union County, OH. Same-day dispatch, upfront pricing, no Columbus travel fees." />
+  <style>
+    :root {
+      --navy: #0f2438;
+      --navy-light: #1a3a58;
+      --accent: #e65100;
+      --accent-hover: #c64300;
+      --bg: #f6f8fa;
+      --white: #ffffff;
+      --text: #1c2430;
+      --muted: #5a6778;
+      --border: #dce3ec;
+      --green: #147a4c;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.5;
+      padding-bottom: 72px;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+    /* Top bar */
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 12px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+    }
+    .brand span { color: var(--accent); }
+    .nav-phone {
+      background: var(--accent);
+      color: var(--white);
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.98rem;
+      white-space: nowrap;
+      transition: background 0.15s;
+    }
+    .nav-phone:hover { background: var(--accent-hover); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      color: var(--white);
+      padding: 48px 0 56px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: start;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.14);
+      color: #ffd8c2;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+      line-height: 1.14;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin-bottom: 16px;
+    }
+    .subhead {
+      font-size: 1.08rem;
+      color: #d6e2ef;
+      margin-bottom: 24px;
+      max-width: 540px;
+    }
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .btn-call {
+      background: var(--accent);
+      color: var(--white);
+      font-weight: 800;
+      font-size: 1.08rem;
+      padding: 15px 24px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 8px 20px rgba(230, 81, 0, 0.35);
+    }
+    .btn-call:hover { background: var(--accent-hover); }
+    .trust-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 18px;
+      font-size: 0.94rem;
+      color: #e6eef7;
+    }
+    .trust-list li::before {
+      content: "✓ ";
+      color: #4ade80;
+      font-weight: 800;
+    }
+
+    /* Lead Form Card */
+    .form-card {
+      background: var(--white);
+      color: var(--text);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+    }
+    .form-card h2 {
+      font-size: 1.3rem;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .form-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .field { margin-bottom: 13px; }
+    .field label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: var(--navy);
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.98rem;
+      font-family: inherit;
+      color: var(--text);
+      background: #fbfcfd;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: none;
+      border-color: var(--navy-light);
+      background: var(--white);
+    }
+    .btn-submit {
+      width: 100%;
+      background: var(--navy);
+      color: var(--white);
+      border: none;
+      border-radius: 9px;
+      padding: 14px;
+      font-size: 1.02rem;
+      font-weight: 800;
+      cursor: pointer;
+      margin-top: 4px;
+    }
+    .btn-submit:hover { background: var(--navy-light); }
+    .form-note {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+    .success-box {
+      display: none;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      color: var(--green);
+      padding: 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    /* Sections */
+    section { padding: 48px 0; }
+    .section-title {
+      font-size: 1.65rem;
+      color: var(--navy);
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+    .section-sub { color: var(--muted); margin-bottom: 26px; max-width: 640px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .card h3 { font-size: 1.08rem; color: var(--navy); margin-bottom: 8px; }
+    .card p { font-size: 0.93rem; color: var(--muted); }
+
+    .area-strip {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 0;
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .chip {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    footer {
+      padding: 28px 0;
+      color: var(--muted);
+      font-size: 0.84rem;
+      text-align: center;
+    }
+
+    /* Sticky mobile call bar */
+    .mobile-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--accent);
+      color: var(--white);
+      text-align: center;
+      padding: 15px 16px;
+      font-weight: 800;
+      font-size: 1.08rem;
+      z-index: 50;
+      box-shadow: 0 -4px 16px rgba(0,0,0,0.18);
+    }
+
+    @media (max-width: 820px) {
+      .hero-grid, .cards { grid-template-columns: 1fr; }
+      .trust-list { grid-template-columns: 1fr; }
+      .hero { padding: 32px 0 40px; }
+      .mobile-bar { display: block; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- =======================================================================
+     QUICK LAUNCH CONFIG: Replace the 2 values below before uploading!
+     1. Replace (937) 555-0199 and +19375550199 with your CallRail/Twilio number
+     2. Form endpoint is wired to FormSubmit.co (free) -> delivers leads to
+        the bot inbox. Swap the action URL if you move to another form service.
+     ======================================================================= -->
+
+<header>
+  <div class="container nav">
+    <div class="brand">Marysville <span>Heating &amp; Plumbing</span></div>
+    <a class="nav-phone" href="tel:+19375550199">Call (937) 555-0199</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="badge">Union County, OH &bull; Same-Day Local Dispatch</div>
+      <h1>Furnace Out or Pipes Freezing in Marysville? Get a Local Tech Out Today.</h1>
+      <p class="subhead">
+        Fast, licensed Marysville &amp; Union County heating, cooling, and plumbing service—upfront quotes before work begins and zero Columbus travel surcharges.
+      </p>
+      <div class="hero-cta-row">
+        <a class="btn-call" href="tel:+19375550199">&#9742; Call Now: (937) 555-0199</a>
+      </div>
+      <ul class="trust-list">
+        <li>Same-day emergency repair</li>
+        <li>Licensed &amp; insured Ohio techs</li>
+        <li>Upfront flat-rate pricing</li>
+        <li>All furnace &amp; AC brands serviced</li>
+      </ul>
+    </div>
+
+    <div class="form-card" id="quote">
+      <h2>Get a Callback in 15 Minutes</h2>
+      <p>Tell us what's happening and a local dispatcher will call you right back.</p>
+      <form id="leadForm" action="https://formsubmit.co/ajax/whati4got-jjgp86@mail.grokbot.com" method="POST">
+        <input type="hidden" name="_subject" value="New Marysville HVAC/Plumbing Lead" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <div class="field">
+          <label for="name">Your Name</label>
+          <input id="name" name="name" type="text" placeholder="Jane Smith" required />
+        </div>
+        <div class="field">
+          <label for="phone">Phone Number</label>
+          <input id="phone" name="phone" type="tel" placeholder="(937) 555-1234" required />
+        </div>
+        <div class="field">
+          <label for="zip">ZIP Code</label>
+          <input id="zip" name="zip" type="text" value="43040" maxlength="10" required />
+        </div>
+        <div class="field">
+          <label for="issue">What do you need fixed today?</label>
+          <select id="issue" name="issue" required>
+            <option value="Furnace / Heating Not Working">Furnace / Heating Not Working</option>
+            <option value="Frozen or Burst Pipe / Leak">Frozen or Burst Pipe / Water Leak</option>
+            <option value="Water Heater Repair or Replacement">Water Heater Repair or Replacement</option>
+            <option value="Clogged Drain / Sewer Backup">Clogged Drain / Sewer Backup</option>
+            <option value="New Furnace or AC System Quote">New Furnace or AC System Quote</option>
+            <option value="Other HVAC or Plumbing Issue">Other HVAC or Plumbing Issue</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-submit">Request Fast Local Callback &rarr;</button>
+        <div class="form-note">Direct local service in Marysville &amp; Union County. No spam.</div>
+      </form>
+      <div class="success-box" id="successBox">
+        Got it! Your request is in—a local Marysville dispatcher will call you shortly. Need urgent help? Call (937) 555-0199 now.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="section-title">Fast Help for the Problems That Can't Wait</h2>
+    <p class="section-sub">Whether your heat quit at 22&deg;F or a pipe is leaking under the sink, we connect you directly with a stocked Union County service truck.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>Furnace &amp; Heating Repair</h3>
+        <p>No heat, short cycling, pilot/igniter failures, heat pump defrost issues, and full high-efficiency furnace replacements.</p>
+      </div>
+      <div class="card">
+        <h3>Emergency Plumbing &amp; Leaks</h3>
+        <p>Frozen and burst pipes, main shutoff repairs, sump pumps, slab leaks, and emergency water line fixes.</p>
+      </div>
+      <div class="card">
+        <h3>Water Heaters &amp; Drains</h3>
+        <p>Same-day tank and tankless water heater replacements, backed-up main lines, and stubborn drain clearing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="area-strip">
+  <div class="container">
+    <strong style="color: var(--navy);">Serving Marysville &amp; Surrounding Union County Communities:</strong>
+    <div class="chips">
+      <span class="chip">Marysville (43040)</span>
+      <span class="chip">Plain City</span>
+      <span class="chip">Milford Center</span>
+      <span class="chip">Richwood</span>
+      <span class="chip">Raymond</span>
+      <span class="chip">Unionville Center</span>
+      <span class="chip">New California</span>
+      <span class="chip">Jerome Township</span>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p>Marysville Heating &amp; Plumbing Connect &bull; Local Homeowner Dispatch Service for Union County, OH.</p>
+    <p style="margin-top:6px;">We connect Union County homeowners directly with licensed, independent local HVAC and plumbing contractors.</p>
+  </div>
+</footer>
+
+<a class="mobile-bar" href="tel:+19375550199">&#9742; Tap to Call Local Tech: (937) 555-0199</a>
+
+<script>
+  const form = document.getElementById("leadForm");
+  const successBox = document.getElementById("successBox");
+  const submitBtn = form.querySelector("button[type=submit]");
+  form.addEventListener("submit", async function (e) {
+    e.preventDefault();
+    const payload = {};
+    new FormData(form).forEach(function (v, k) { payload[k] = v; });
+    submitBtn.disabled = true;
+    const originalLabel = submitBtn.innerHTML;
+    submitBtn.innerHTML = "Sending...";
+    try {
+      const res = await fetch(form.action, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      let data = {};
+      try { data = await res.json(); } catch (_) {}
+      const ok = res.ok && String(data.success) !== "false";
+      if (ok) {
+        form.style.display = "none";
+        successBox.style.display = "block";
+      } else {
+        alert("Something went wrong sending your request. Please call (937) 555-0199 directly.");
+      }
+    } catch (err) {
+      alert("Network error. Please call (937) 555-0199 directly.");
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalLabel;
+    }
+  });
+</script>
+</body>
+</html>
